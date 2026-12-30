@@ -9,7 +9,7 @@
 
 ## 🇵🇱 Wersja polska (PL)
 
-Repozytorium zawiera komplet zrealizowanych notatników Jupyter oraz skryptów pomocniczych z kursu **IoT Fundamentals: Big Data & Analytics** (Cisco Networking Academy / Analityka Big Data). Materiały obejmują drogę od podstaw języka Python, przez przetwarzanie danych w Pandas i SQLite, statystykę, regresję i klasyfikację, aż po wizualizację geoprzestrzenną, wizję komputerową na Raspberry Pi oraz optymalizację modeli.
+Repozytorium zawiera komplet zrealizowanych notatników Jupyter oraz skryptów pomocniczych z laboratoriów na studiach **Big Data & Analytics** (Analityka Big Data). Materiały obejmują drogę od podstaw języka Python, przez przetwarzanie danych w Pandas i SQLite, statystykę, regresję i klasyfikację, aż po wizualizację geoprzestrzenną, wizję komputerową na Raspberry Pi oraz optymalizację modeli.
 
 ### Spis modułów
 
@@ -38,7 +38,7 @@ Repozytorium zawiera komplet zrealizowanych notatników Jupyter oraz skryptów p
 
 > **⚠️Important:**  This repository contains **`.ipynb` and `.py` files only** (large datasets, `Data/` folders, `.db`/`.csv` files, and `Images/` assets are omitted due to size / repository cleanliness).
 
-This repository collects Jupyter notebooks and helper scripts from the **IoT Fundamentals: Big Data & Analytics** course. It progresses from Python fundamentals, Pandas/SQLite workflows, statistics, regression, and classification to geospatial choropleth mapping, Raspberry Pi computer vision, and classifier optimization.
+This repository collects Jupyter notebooks and helper scripts from the **Big Data & Analytics** labs. It progresses from Python fundamentals, Pandas/SQLite workflows, statistics, regression, and classification to geospatial choropleth mapping, Raspberry Pi computer vision, and classifier optimization.
 
 ### Modules Overview
 
